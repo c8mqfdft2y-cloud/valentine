@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine 💘</title>
+<style>
+body {
+  font-family: Arial;
+  background: #fafafa;
+  text-align: center;
+  margin-top: 80px;
+}
+button {
+  padding: 12px 30px;
+  font-size: 18px;
+  border-radius: 20px;
+  border: none;
+  margin: 10px;
+}
+.yes { background:#ff5c8a; color:white; }
+.no { background:#ddd; }
+img { width:280px; margin-top:30px; border-radius:15px; }
+</style>
+</head>
+
+<body>
+
+<div id="q">
+  <div style="font-size:60px">🧸</div>
+  <h2>REEM will you be my Valentine?</h2>
+  <button class="no" onclick="moveNo()">No 😢</button>
+  <button class="yes" onclick="yes()">Yes 💖</button>
+</div>
+
+<div id="a" style="display:none;">
+  <h2>YAAAY 🥹💞</h2>
+  <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9">
+</div>
+
+<script>
+function yes(){
+  q.style.display="none";
+  a.style.display="block";
+}
+function moveNo(){
+  const n=document.querySelector('.no');
+  n.style.position="absolute";
+  n.style.top=Math.random()*80+"%";
+  n.style.left=Math.random()*80+"%";
+}
+</script>
+
+</body>
+</html>
